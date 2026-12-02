@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 0cf3f3228ef48cc4689c6f204db4b0b3
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - canvasPrefab: {fileID: 6062792412664739387, guid: dc723d892761b4a4abcfab8bea01fcb6, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
